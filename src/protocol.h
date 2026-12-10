@@ -315,6 +315,9 @@ Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA  02111-1307, USA.
 # define spraynet_clear_one	5
 # define spraynet_begin_silent	6
 # define spraynet_accept_need_pixels 1
+# define spraynet_accept_pending 2 // Initial accept; a final accept/deny follows the upload
+# define spraynet_max_placements 64
+# define spraynet_cache_images 64 // Maximum hashes a sender may assume the receiver retains
 # define spraynet_hash_bytes	8
 # define spraynet_max_width	128
 # define spraynet_max_height	128
